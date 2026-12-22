@@ -2,7 +2,7 @@
 
 # André Porto
 
-**Software Engineer · UI/UX & Graphic Designer · Data Scientist**
+**Software Engineer · UI/UX & Graphic Designer · Psychologist**
 
 *20+ years crafting interfaces, typography, and software — from iOS & macOS to native Linux desktop apps.*
 
