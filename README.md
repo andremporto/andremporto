@@ -35,6 +35,7 @@ I bridge **Design, Psychology, and Engineering**. With a background in **Graphic
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[Cascade](https://github.com/andremporto/cascade-files)** | Finder-inspired Miller Columns file manager for Linux with Quick Look, Storage Overview & System Cleaner | `Rust` `Tauri` `React` `TypeScript` |
+| **[Kiroo](https://github.com/andremporto/kiroo-showcase)** *(Case Study)* | Native Android copilot (100% local) for rideshare drivers with real-time offer overlays, ML Kit OCR, SQLite reporting & CameraX *(private source)* | `Kotlin` `Android` `ML Kit` `SQLite` |
 | **[Gemini Burn Widget](https://github.com/andremporto/gemini-burn-widget)** | Lightweight desktop widget for monitoring Gemini API usage | `Python` `Linux` |
 | **[Porto Dark Xcode Theme](https://github.com/andremporto/Porto-Dark-Xcode-Theme)** | Custom dark color theme designed for comfortable long coding sessions in Xcode | `Xcode` `Theme` |
 
@@ -44,7 +45,7 @@ I bridge **Design, Psychology, and Engineering**. With a background in **Graphic
 
 **Engineering**
 
-[![Engineering Skills](https://skillicons.dev/icons?i=rust,tauri,ts,react,swift,python,js,postgres,linux,apple,git)](https://skillicons.dev)
+[![Engineering Skills](https://skillicons.dev/icons?i=rust,tauri,ts,react,swift,kotlin,android,python,js,postgres,linux,apple,git)](https://skillicons.dev)
 
 **Design & Creative**
 
