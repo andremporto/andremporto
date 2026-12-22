@@ -45,7 +45,7 @@ I bridge **Design, Psychology, and Engineering**. With a background in **Graphic
 
 **Engineering**
 
-[![Engineering Skills](https://skillicons.dev/icons?i=rust,tauri,ts,react,swift,kotlin,android,python,js,postgres,linux,apple,git)](https://skillicons.dev)
+[![Engineering Skills](https://skillicons.dev/icons?i=rust,tauri,ts,react,swift,kotlin,androidstudio,python,js,postgres,linux,apple,git)](https://skillicons.dev)
 
 **Design & Creative**
 
