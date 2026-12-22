@@ -1,57 +1,60 @@
-<!-- [![Banner](./icons/README.png)](https://andreporto.dev.br) -->
+<div align="center">
 
-# Hi, I'm André Porto 👋
+# André Porto
 
-<p>
-I'm a Mobile iOS Developer and Data Scientist with a degree in design and psychology. 20+ years of experience in graphic design, front-end development and user interface design, as well as experience in typography and UI/UX. Where teamwork is essential, I focus on efficiency, sustainability, optimization, integration and innovation.
-</P>
+**Software Engineer · UI/UX & Graphic Designer · Data Scientist**
 
-☕️ A Coffee Oriented Developer.
+*20+ years crafting interfaces, typography, and software — from iOS & macOS to native Linux desktop apps.*
 
-- 🇧🇷 Based in Brazil
-- 🖥️ Reach my portfolio at [My Website](https://andreporto.vercel.app/)
-- ✉️ Contact me at [andreporto@me.com](mailto:andreporto@me.com)
+📍 Aracaju, Brazil &nbsp;·&nbsp; ☕ Coffee-Oriented Developer
 
-## Find me here
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white)](https://andreporto.vercel.app/)
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andremporto/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/souandreporto/)
-[![Twitter](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/andremporto)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1F1E1C?style=for-the-badge&logo=vercel&logoColor=white)](https://andreporto.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andremporto)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/andreportopsi)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/andremporto)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andreporto@me.com)
 
-## Programing skills
-
-<div style="display: inline_block">
-  <!-- <img align="center" height="45" width="45" pointer-events="none" src="./icons/apple.svg" target="_blank"> -->
-  <img align="center" height="50" width="50" src="./icons/ios.svg" target="_blank">
-  <img align="center" height="46" width="46" src="./icons/macos.svg" target="_blank">
-  <img align="center" height="47" width="47" src="./icons/swift2.png">
-  <img align="center" height="47" width="47" src="./icons/swiftui.png">
-  <img align="center" height="47" width="47" src="./icons/swiftdata.png">
-  <img align="center" height=49" width=49" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg">
-  <!-- <img align="center" height="52" width="52" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg">
-  <img align="center" height="35" width="35" src="./icons/cocoapods.svg" target="_blank"> -->
-<!--   <img align="center" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"> -->
-  <img align="center" height="44" width="44" src="./icons/python.svg" target="_blank">
-  <img align="center" height="41" width="41" src="./icons/js.svg" target="_blank">
-  <img align="center" height="38" width="38" src="./icons/sql.svg" target="_blank">
 </div>
 
-## Design skills
+---
 
-<div style="display: inline_block">
-  <img align="center" height="37" width="37" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg">
-  <img align="center" height="45" width="45" src="./icons/pixelmator.png">
-  <img align="center" height="45" width="45" src="./icons/photoshop.png">
-  <img align="center" height="45" width="45" src="./icons/illustrator.png">
-  <img align="center" height="45" width="45" src="./icons/lightroom.png">
-  <img align="center" height="45" width="45" src="./icons/corel.png">
+### 👋 About Me
+
+I bridge **Design, Psychology, and Engineering**. With a background in **Graphic Design** and **Psychology**, and over 20 years of experience in UI/UX, typography, and software development, I focus on building tools that feel fast, intentional, and human-centered.
+
+- 🐧 Currently building **[Cascade](https://github.com/andremporto/cascade-files)** — a Finder-inspired Miller Columns file manager for Linux with **Rust, Tauri v2 & React**
+- 📱 Experienced in **iOS / macOS** development (**Swift, SwiftUI, Xcode**) and **Data Science** (**Python, SQL**)
+- 🎨 Passionate about clean visual systems, typography, and open-source desktop craftsmanship
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[Cascade](https://github.com/andremporto/cascade-files)** | Finder-inspired Miller Columns file manager for Linux with Quick Look, Storage Overview & System Cleaner | `Rust` `Tauri` `React` `TypeScript` |
+| **[Gemini Burn Widget](https://github.com/andremporto/gemini-burn-widget)** | Lightweight desktop widget for monitoring Gemini API usage | `Python` `Linux` |
+| **[Porto Dark Xcode Theme](https://github.com/andremporto/Porto-Dark-Xcode-Theme)** | Custom dark color theme designed for comfortable long coding sessions in Xcode | `Xcode` `Theme` |
+
+---
+
+### 🛠️ Tech & Design Stack
+
+**Engineering**
+
+[![Engineering Skills](https://skillicons.dev/icons?i=rust,tauri,ts,react,swift,python,js,postgres,linux,apple,git)](https://skillicons.dev)
+
+**Design & Creative**
+
+[![Design Skills](https://skillicons.dev/icons?i=figma,ps,ai,xd)](https://skillicons.dev)
+
+---
+
+### 📊 GitHub Overview
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=andremporto&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" alt="André Porto GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andremporto&layout=compact&theme=transparent&hide_border=true" alt="Most Used Languages" />
 </div>
-
-## Language Status
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andremporto&layout=compact&langs_count=7&theme=dracula"/>
-
-<!-- ### Support Me
-
-<a href="https://www.buymeacoffee.com/andremporto"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a> -->
